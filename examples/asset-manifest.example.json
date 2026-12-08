@@ -1,0 +1,62 @@
+{
+  "name": "town-dock",
+  "tile": { "w": 64, "h": 32 },
+  "sheets": [
+    {
+      "id": "character",
+      "image": "assets/character.png",
+      "size": { "w": 192, "h": 256 },
+      "cell": { "w": 64, "h": 64 },
+      "columns": 3,
+      "rows": 4,
+      "frames": [
+        { "id": "idle_0", "sheet": "character", "rect": { "x": 0,   "y": 0,   "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "idle", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "idle_1", "sheet": "character", "rect": { "x": 64,  "y": 0,   "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "idle", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "idle_2", "sheet": "character", "rect": { "x": 128, "y": 0,   "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "idle", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_0", "sheet": "character", "rect": { "x": 0,   "y": 64,  "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_1", "sheet": "character", "rect": { "x": 64,  "y": 64,  "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_2", "sheet": "character", "rect": { "x": 128, "y": 64,  "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_3", "sheet": "character", "rect": { "x": 0,   "y": 128, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_4", "sheet": "character", "rect": { "x": 64,  "y": 128, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_5", "sheet": "character", "rect": { "x": 128, "y": 128, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_6", "sheet": "character", "rect": { "x": 0,   "y": 192, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_7", "sheet": "character", "rect": { "x": 64,  "y": 192, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] },
+        { "id": "walk_8", "sheet": "character", "rect": { "x": 128, "y": 192, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "character", "state": "walk", "direction": "south", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["hero"] }
+      ]
+    },
+    {
+      "id": "tiles",
+      "image": "assets/tiles.png",
+      "size": { "w": 384, "h": 64 },
+      "cell": { "w": 64, "h": 64 },
+      "columns": 6,
+      "rows": 1,
+      "frames": [
+        { "id": "tile_stone",      "sheet": "tiles", "rect": { "x": 0,   "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["plaza"] },
+        { "id": "tile_cobble",     "sheet": "tiles", "rect": { "x": 64,  "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["road"] },
+        { "id": "tile_grass",      "sheet": "tiles", "rect": { "x": 128, "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["grass"] },
+        { "id": "tile_dirt",       "sheet": "tiles", "rect": { "x": 192, "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["path"] },
+        { "id": "tile_water",      "sheet": "tiles", "rect": { "x": 256, "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["water", "impassable"] },
+        { "id": "tile_grass_dirt", "sheet": "tiles", "rect": { "x": 320, "y": 0, "w": 64, "h": 64 }, "anchor": [0.5, 1.0], "type": "terrain", "footprint": [[0, 0]], "zHeight": 0, "collidable": false, "tags": ["transition"] }
+      ]
+    },
+    {
+      "id": "environment",
+      "image": "assets/environment.png",
+      "size": { "w": 512, "h": 256 },
+      "frames": [
+        { "id": "prop_dock",          "sheet": "environment", "rect": { "x": 0,   "y": 0,  "w": 128, "h": 64 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0], [1, 0]], "zHeight": 0, "collidable": false, "tags": ["landmark:dock"] },
+        { "id": "prop_rowboat",       "sheet": "environment", "rect": { "x": 128, "y": 0,  "w": 64,  "h": 64 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 0, "collidable": false, "tags": ["landmark:dock", "vehicle"] },
+        { "id": "prop_well",          "sheet": "environment", "rect": { "x": 192, "y": 0,  "w": 64,  "h": 80 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 1, "collidable": true,  "tags": ["landmark:well"] },
+        { "id": "prop_streetlamp",    "sheet": "environment", "rect": { "x": 256, "y": 0,  "w": 32,  "h": 64 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 2, "collidable": true,  "tags": ["landmark:lamp", "light"] },
+        { "id": "prop_barrel",        "sheet": "environment", "rect": { "x": 288, "y": 0,  "w": 32,  "h": 48 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 0, "collidable": true,  "tags": [] },
+        { "id": "prop_crate",         "sheet": "environment", "rect": { "x": 320, "y": 0,  "w": 32,  "h": 32 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 0, "collidable": true,  "tags": ["landmark:crates"] },
+        { "id": "prop_bush",          "sheet": "environment", "rect": { "x": 352, "y": 0,  "w": 48,  "h": 40 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 0, "collidable": false, "tags": [] },
+        { "id": "prop_flag_table",    "sheet": "environment", "rect": { "x": 400, "y": 0,  "w": 64,  "h": 64 }, "anchor": [0.5, 1.0], "type": "prop",     "footprint": [[0, 0]],           "zHeight": 1, "collidable": true,  "tags": ["landmark:flag"] },
+        { "id": "wall_stone_torch",   "sheet": "environment", "rect": { "x": 0,   "y": 80, "w": 64,  "h": 64 }, "anchor": [0.5, 1.0], "type": "building", "footprint": [[0, 0]],           "zHeight": 1, "collidable": true,  "tags": ["wall", "light"] },
+        { "id": "wall_timber_window", "sheet": "environment", "rect": { "x": 64,  "y": 80, "w": 64,  "h": 64 }, "anchor": [0.5, 1.0], "type": "building", "footprint": [[0, 0]],           "zHeight": 1, "collidable": true,  "tags": ["wall", "timber"] },
+        { "id": "roof_terracotta",    "sheet": "environment", "rect": { "x": 128, "y": 80, "w": 64,  "h": 48 }, "anchor": [0.5, 1.0], "type": "building", "footprint": [[0, 0]],           "zHeight": 2, "collidable": true,  "tags": ["roof"] }
+      ]
+    }
+  ]
+}

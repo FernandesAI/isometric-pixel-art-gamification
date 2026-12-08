@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+# Generated art outputs belong to the consuming project, not the skill repo.
+assets/*.png
+*.png
